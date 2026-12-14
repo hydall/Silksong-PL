@@ -422,6 +422,20 @@ nav.scrolled {
   text-transform: uppercase;
 }
 
+.version-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px 28px;
+  margin-top: 28px;
+}
+
+.version-row .version-note,
+.version-row .download-alt {
+  margin: 0;
+}
+
 /* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ INSTALACJA â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .install-step {
   display: flex;
