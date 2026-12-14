@@ -578,6 +578,35 @@ nav.scrolled {
   padding-bottom: 0;
 }
 
+.checkpoint-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 18px;
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+
+.checkpoint-downloads-label {
+  font-family: 'Perpetua', Georgia, serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--white-dim);
+  opacity: 0.6;
+}
+
+.checkpoint-downloads a {
+  color: var(--white);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  transition: border-color 0.2s;
+}
+
+.checkpoint-downloads a:hover {
+  border-color: var(--white);
+}
+
 
 /* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ TWÃ“RCY â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 /* ────────────────── TWÓRCY ────────────────── */
